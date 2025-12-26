@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サポート | ヘルプマークサポート</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #faf8f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #e8b4b8;
+        }
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #e8b4b8, #d4a4a8);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 36px;
+        }
+        h1 {
+            color: #5d4e4e;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .app-name {
+            color: #e8b4b8;
+            font-size: 14px;
+        }
+        section {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #5d4e4e;
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 4px solid #e8b4b8;
+        }
+        h3 {
+            color: #5d4e4e;
+            font-size: 16px;
+            margin: 20px 0 10px;
+        }
+        p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature-card {
+            background: #fef5f5;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+        .feature-card .icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .feature-card h3 {
+            color: #5d4e4e;
+            font-size: 14px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .feature-card p {
+            font-size: 12px;
+            color: #888;
+            margin: 0;
+        }
+        .faq-item {
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-question {
+            color: #5d4e4e;
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .faq-question::before {
+            content: "Q";
+            background: #e8b4b8;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+        .faq-answer {
+            color: #555;
+            padding-left: 34px;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #e8b4b8, #d4a4a8);
+            color: white;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+        }
+        .contact-box h2 {
+            color: white;
+            border: none;
+            padding: 0;
+            margin-bottom: 15px;
+        }
+        .contact-box a {
+            color: white;
+        }
+        .contact-button {
+            display: inline-block;
+            background: white;
+            color: #e8b4b8;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+        .contact-button:hover {
+            transform: scale(1.05);
+        }
+        .tips-box {
+            background: #f0f7ff;
+            border-left: 4px solid #b8d4e3;
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin: 15px 0;
+        }
+        .tips-box h4 {
+            color: #4a6d7c;
+            margin-bottom: 8px;
+        }
+        .version-info {
+            text-align: center;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #888;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 12px;
+        }
+        footer a {
+            color: #e8b4b8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">❤️</div>
+            <h1>サポート</h1>
+            <p class="app-name">ヘルプマークサポート</p>
+        </header>
+
+        <section>
+            <h2>アプリについて</h2>
+            <p>「ヘルプマークサポート」は、お年寄りや障害をお持ちの方々が、困ったときに周囲の方へ助けを求めやすくするためのアプリです。</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🆘</div>
+                    <h3>たすけをよぶ</h3>
+                    <p>ボタンひとつで助けを求められます</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h3>メッセージ</h3>
+                    <p>伝えたいことを簡単に表示</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">
+                        <!-- 🪪（IDカードのアイコン）は一部環境で文字化けや表示エラーが起きるので念のため画像代用に修正 -->
+                        <img src="https://twemoji.maxcdn.com/v/latest/svg/1faaa.svg" alt="IDカード" width="32" height="32" style="width: 32px; height: 32px;" />
+                    </div>
+                    <h3>マイじょうほう</h3>
+                    <p>緊急カードをいつでも表示</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📅</div>
+                    <h3>たいちょう</h3>
+                    <p>毎日の体調を記録</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔔</div>
+                    <h3>リマインダー</h3>
+                    <p>薬や病院を忘れない</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔊</div>
+                    <h3>よみあげ</h3>
+                    <p>メッセージを音声で伝える</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>使い方ガイド</h2>
+            
+            <h3>🆘 たすけをよぶ</h3>
+            <p>ホーム画面の大きなSOSボタンをタップすると、助けが必要なことを画面に大きく表示します。「おんせいでつたえる」ボタンを押すと、音声でも伝えることができます。</p>
+            
+            <h3>💬 メッセージ</h3>
+            <p>よく使うメッセージが用意されています。タップするとメッセージが大きく表示され、読み上げボタンで音声でも伝えられます。</p>
+            
+            <h3>
+                <!-- 🪪（IDカードのアイコン）もエンコーディングエラーに備えて画像にする -->
+                <img src="https://twemoji.maxcdn.com/v/latest/svg/1faaa.svg" alt="IDカード" width="16" height="16" style="width: 1em; height: 1em; vertical-align: middle;" /> マイじょうほう
+            </h3>
+            <p>お名前、病気・症状、緊急連絡先、かかりつけ病院などを登録できます。右上のカードアイコンをタップすると、緊急カードとして表示できます。</p>
+            
+            <h3>📅 たいちょう</h3>
+            <p>カレンダーで日付を選んで、その日の体調を記録できます。体調の変化を確認するのに役立ちます。</p>
+            
+            <h3>🔔 リマインダー</h3>
+            <p>薬を飲む時間や病院の予約など、忘れたくないことを登録すると、設定した時間に通知でお知らせします。</p>
+            
+            <div class="tips-box">
+                <h4>💡 ヒント</h4>
+                <p>初めてお使いになる方は、まず「マイじょうほう」に情報を登録しておくと、緊急時にすぐに情報を表示できます。</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>よくある質問</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">登録した情報は他の人に見られますか？</div>
+                <div class="faq-answer">いいえ。登録した情報はすべてお使いの端末内にのみ保存され、外部に送信されることはありません。画面を他の方に見せたときのみ、情報が見えます。</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">通知が届きません</div>
+                <div class="faq-answer">端末の「設定」アプリから、本アプリの通知が許可されているかご確認ください。また、おやすみモードやサイレントモードが有効になっていないかもご確認ください。</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">音声が再生されません</div>
+                <div class="faq-answer">端末の音量がオンになっているかご確認ください。また、マナーモードが解除されているかもご確認ください。</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">データを消したいときは？</div>
+                <div class="faq-answer">各画面で入力した内容を削除するか、アプリをアンインストールするとすべてのデータが削除されます。</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">機種変更したらデータは移行できますか？</div>
+                <div class="faq-answer">申し訳ございませんが、現在のバージョンではデータの移行機能はございません。新しい端末で再度情報を登録してください。</div>
+            </div>
+        </section>
+
+        <section class="contact-box">
+            <h2>お問い合わせ</h2>
+            <p>ご不明な点やご要望がございましたら、<br>お気軽にお問い合わせください。</p>
+            <a href="mailto:herupumakusapoto@gmail.com" class="contact-button">📧 <span style="color: #d4707a;">herupumakusapoto@gmail.com</span></a>
+        </section>
+
+        <section>
+            <div class="version-info">
+                <p><strong>ヘルプマークサポート</strong></p>
+                <p>バージョン 1.0.0</p>
+            </div>
+        </section>
+
+        <footer>
+            <p><a href="privacy-policy.html">プライバシーポリシー</a></p>
+            <p style="margin-top: 10px;">© 2025 ヘルプマークサポート All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
